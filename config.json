@@ -1,16 +1,29 @@
 {
  "slides": [
   {
-   "photo": "photos/verre_porte_separation.jpg",
-   "kicker": "VERRE SUR MESURE",
+   "photo": "photos/douche_noir_01.jpg",
+   "kicker": "CABINES DE DOUCHE",
    "title": [
-    "Portes et séparations",
-    "en verre"
+    "Paroi de douche",
+    "verre sécurit"
    ],
-   "top_sub": "Fabrication et montage",
+   "top_sub": "Profilés noirs",
    "bottom": [
-    "Verre sécurit",
-    "Réalisation chez un client"
+    "Sur mesure",
+    "Écrivez PRIX en commentaire"
+   ]
+  },
+  {
+   "photo": "photos/miroir_led_rectangulaire.jpg",
+   "kicker": "MIROIRS LED",
+   "title": [
+    "Miroir LED",
+    "salle de bain"
+   ],
+   "top_sub": "Réalisation chez un client",
+   "bottom": [
+    "Éclairage LED",
+    "Demandez votre devis"
    ]
   },
   {
@@ -24,19 +37,6 @@
    "bottom": [
     "Fabriquée et montée par notre atelier",
     "Demandez votre devis"
-   ]
-  },
-  {
-   "photo": "photos/douche_noir_01.jpg",
-   "kicker": "CABINES DE DOUCHE",
-   "title": [
-    "Paroi de douche",
-    "verre sécurit"
-   ],
-   "top_sub": "Profilés noirs",
-   "bottom": [
-    "Sur mesure",
-    "Écrivez PRIX en commentaire"
    ]
   }
  ],
