@@ -1,8 +1,8 @@
 {
  "slides": [
-  {"photo":"photos/verre_rampe_escalier.jpg","kicker":"VERRE SUR MESURE","title":["Votre escalier","en verre"],"top_sub":"Rampe en verre","bottom":["Verre sur mesure","Fabrication et montage"]},
-  {"photo":"photos/verre_garde_corps_balcon.jpg","kicker":"VERRE SUR MESURE","title":["Balcon avec","garde-corps"],"top_sub":"Garde-corps en verre","bottom":["Verre sécurit","Fabrication et montage"]},
-  {"photo":"photos/verre_porte_separation.jpg","kicker":"VERRE SUR MESURE","title":["Porte en verre","sur mesure"],"top_sub":"Pour séparer vos espaces","bottom":["Envoyez-nous une photo","Écrivez PRIX en commentaire"]}
+  {"photo":"photos/douche_noir_01.jpg","kicker":"DOUCHE SUR MESURE","title":["Votre douche","sur mesure"],"top_sub":"Parois et cabines","bottom":["Verre sécurit","Profilés noirs"]},
+  {"photo":"photos/miroir_led_ovale.jpg","kicker":"SALLE DE BAIN","title":["Ajoutez un","miroir LED"],"top_sub":"Modèle ovale","bottom":["Éclairage LED","Une touche moderne"]},
+  {"photo":"photos/miroir_led_rectangulaire.jpg","kicker":"SALLE DE BAIN","title":["Ou un modèle","rectangulaire"],"top_sub":"Miroir LED","bottom":["Envoyez-nous une photo","Écrivez PRIX en commentaire"]}
  ],
- "cta": {"lines":["Rampes  •  Garde-corps  •  Portes","Verre sécurit sur mesure"],"phone":"97 565 783","address":"Av Abu Dhabi, Hammamet"}
+ "cta": {"lines":["Cabines de douche  •  Miroirs LED","Verre sécurit sur mesure"],"phone":"97 565 783","address":"Av Abu Dhabi, Hammamet"}
 }
