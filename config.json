@@ -1,8 +1,8 @@
 {
  "slides": [
-  {"photo":"photos/miroir_led_atelier.jpg","kicker":"NOTRE ATELIER","title":["Verre & miroir","sur mesure"],"top_sub":"À Hammamet","bottom":["Fabrication et montage","STE Espace Hammamet"]},
-  {"photo":"photos/miroir_led_ovale.jpg","kicker":"MIROIRS","title":["Miroir LED","ovale"],"top_sub":"Éclairage LED","bottom":["Pour votre intérieur","Miroirs sur mesure"]},
-  {"photo":"photos/verre_rampe_escalier.jpg","kicker":"POSE","title":["Rampe d'escalier","en verre"],"top_sub":"Verre sécurit sur mesure","bottom":["Parlez-nous de votre projet","Écrivez PRIX en commentaire"]}
+  {"photo":"photos/miroir_led_160x60_illustration.jpg","kicker":"NOUVEAUTÉ","title":["Miroir LED","importé"],"top_sub":"160 × 60 cm  •  4 mm","bottom":["Éclairage LED intégré","Pour votre salle de bain"]},
+  {"photo":"photos/miroir_led_rectangulaire.jpg","kicker":"RÉALISATION","title":["Miroir LED","rectangulaire"],"top_sub":"Éclairage LED","bottom":["Installé chez nos clients","Miroirs sur mesure"]},
+  {"photo":"photos/miroir_led_atelier.jpg","kicker":"NOTRE ATELIER","title":["Fabrication","et montage"],"top_sub":"À Hammamet","bottom":["Parlez-nous de votre projet","Écrivez PRIX en commentaire"]}
  ],
  "cta": {"lines":["Miroirs  •  Cabines de douche","Verre sécurit sur mesure"],"phone":"97 565 783","address":"Av Abu Dhabi, Hammamet"}
 }
