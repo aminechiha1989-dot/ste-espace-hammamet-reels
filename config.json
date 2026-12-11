@@ -1,8 +1,8 @@
 {
  "slides": [
-  {"photo":"photos/miroir_led_160x60_illustration.jpg","kicker":"MIROIR LED IMPORTÉ","title":["160 × 60 cm","4 mm"],"top_sub":"Éclairage LED intégré","bottom":["Lumière douce pour votre salle de bain","Chez STE Espace Hammamet"]},
-  {"photo":"photos/miroir_led_ovale.jpg","kicker":"RÉALISATION","title":["Miroir LED","ovale"],"top_sub":"Posé chez nos clients","bottom":["Un style doux et moderne","Sur mesure"]},
-  {"photo":"photos/miroir_led_atelier.jpg","kicker":"NOTRE ATELIER","title":["Fabriqué et","monté par nous"],"top_sub":"Verre et miroir à Hammamet","bottom":["Fabrication et montage","Écrivez PRIX en commentaire"]}
+  {"photo":"photos/douche_noir_01.jpg","kicker":"CONSEIL N°1","title":["Douche :","verre sécurit"],"top_sub":"Paroi sur mesure, profilés noirs","bottom":["Choisissez la sécurité","Fabrication et montage"]},
+  {"photo":"photos/miroir_led_rectangulaire.jpg","kicker":"CONSEIL N°2","title":["Miroir LED","au-dessus du lavabo"],"top_sub":"Éclairage LED intégré","bottom":["Une lumière douce au quotidien","Rectangulaire ou ovale"]},
+  {"photo":"photos/verre_garde_corps_balcon.jpg","kicker":"CONSEIL N°3","title":["Balcon :","garde-corps verre"],"top_sub":"Verre sécurit sur mesure","bottom":["Une vue dégagée","Écrivez PRIX en commentaire"]}
  ],
  "cta": {"lines":["Miroirs LED  •  Cabines de douche","Verre sécurit sur mesure"],"phone":"97 565 783","address":"Av Abu Dhabi, Hammamet"}
 }
